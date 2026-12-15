@@ -56,10 +56,54 @@ h1 {
 }
 
 .todo-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
   padding: 12px;
   margin-bottom: 8px;
   background: #fff;
   border: 1px solid #e5e5e5;
   border-radius: 6px;
+}
+
+.todo-label {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.todo-checkbox {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  cursor: pointer;
+}
+
+.todo-text {
   word-break: break-word;
+}
+
+.todo-item.is-completed .todo-text {
+  color: #999;
+  text-decoration: line-through;
+}
+
+.todo-delete-button {
+  flex-shrink: 0;
+  padding: 6px 10px;
+  font-size: 0.875rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 6px;
+  background: #fff;
+  color: #dc2626;
+  cursor: pointer;
+}
+
+.todo-delete-button:hover {
+  background: #fef2f2;
+  border-color: #fca5a5;
 }
